@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00BD2751-A667-4218-82D0-B15C12E03781}|Infrastructure\\Infrastructure.csproj|c:\\users\\carlo\\source\\repos\\workerconsumeroperation\\infrastructure\\kafka\\kafkaconsumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00BD2751-A667-4218-82D0-B15C12E03781}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\kafka\\kafkaconsumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00BD2751-A667-4218-82D0-B15C12E03781}|Infrastructure\\Infrastructure.csproj|c:\\users\\carlo\\source\\repos\\workerconsumeroperation\\infrastructure\\kafka\\kafkaconsumerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00BD2751-A667-4218-82D0-B15C12E03781}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\kafka\\kafkaconsumerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB74CC8-B691-4D73-A92F-3A6F8F3D21C5}|Business\\Business.csproj|c:\\users\\carlo\\source\\repos\\workerconsumeroperation\\business\\handlers\\consolelogmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB74CC8-B691-4D73-A92F-3A6F8F3D21C5}|Business\\Business.csproj|solutionrelative:business\\handlers\\consolelogmessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB74CC8-B691-4D73-A92F-3A6F8F3D21C5}|Business\\Business.csproj|c:\\users\\carlo\\source\\repos\\workerconsumeroperation\\business\\interfaces\\imessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB74CC8-B691-4D73-A92F-3A6F8F3D21C5}|Business\\Business.csproj|solutionrelative:business\\interfaces\\imessagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA386075-0559-473C-8EBF-1638FECC4C52}|WorkerConsumerOperation\\WorkerConsumerOperation.csproj|c:\\users\\carlo\\source\\repos\\workerconsumeroperation\\workerconsumeroperation\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA386075-0559-473C-8EBF-1638FECC4C52}|WorkerConsumerOperation\\WorkerConsumerOperation.csproj|solutionrelative:workerconsumeroperation\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA386075-0559-473C-8EBF-1638FECC4C52}|WorkerConsumerOperation\\WorkerConsumerOperation.csproj|c:\\users\\carlo\\source\\repos\\workerconsumeroperation\\workerconsumeroperation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA386075-0559-473C-8EBF-1638FECC4C52}|WorkerConsumerOperation\\WorkerConsumerOperation.csproj|solutionrelative:workerconsumeroperation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA386075-0559-473C-8EBF-1638FECC4C52}|WorkerConsumerOperation\\WorkerConsumerOperation.csproj|c:\\users\\carlo\\source\\repos\\workerconsumeroperation\\workerconsumeroperation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA386075-0559-473C-8EBF-1638FECC4C52}|WorkerConsumerOperation\\WorkerConsumerOperation.csproj|solutionrelative:workerconsumeroperation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB74CC8-B691-4D73-A92F-3A6F8F3D21C5}|Business\\Business.csproj|c:\\users\\carlo\\source\\repos\\workerconsumeroperation\\business\\interfaces\\ikafkaconsumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB74CC8-B691-4D73-A92F-3A6F8F3D21C5}|Business\\Business.csproj|solutionrelative:business\\interfaces\\ikafkaconsumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00BD2751-A667-4218-82D0-B15C12E03781}|Infrastructure\\Infrastructure.csproj|c:\\users\\carlo\\source\\repos\\workerconsumeroperation\\infrastructure\\kafka\\kafkasettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00BD2751-A667-4218-82D0-B15C12E03781}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\kafka\\kafkasettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00BD2751-A667-4218-82D0-B15C12E03781}|Infrastructure\\Infrastructure.csproj|c:\\users\\carlo\\source\\repos\\workerconsumeroperation\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{00BD2751-A667-4218-82D0-B15C12E03781}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA386075-0559-473C-8EBF-1638FECC4C52}|WorkerConsumerOperation\\WorkerConsumerOperation.csproj|c:\\users\\carlo\\source\\repos\\workerconsumeroperation\\workerconsumeroperation\\workerconsumeroperation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FA386075-0559-473C-8EBF-1638FECC4C52}|WorkerConsumerOperation\\WorkerConsumerOperation.csproj|solutionrelative:workerconsumeroperation\\workerconsumeroperation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KafkaConsumerExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Infrastructure\\Kafka\\KafkaConsumerExtensions.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Kafka\\KafkaConsumerExtensions.cs",
+              "ToolTip": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Infrastructure\\Kafka\\KafkaConsumerExtensions.cs",
+              "RelativeToolTip": "Infrastructure\\Kafka\\KafkaConsumerExtensions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:12:26.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KafkaConsumerService.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Infrastructure\\Kafka\\KafkaConsumerService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Kafka\\KafkaConsumerService.cs",
+              "ToolTip": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Infrastructure\\Kafka\\KafkaConsumerService.cs",
+              "RelativeToolTip": "Infrastructure\\Kafka\\KafkaConsumerService.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAQwAYAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:09:00.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\WorkerConsumerOperation\\Program.cs",
+              "RelativeDocumentMoniker": "WorkerConsumerOperation\\Program.cs",
+              "ToolTip": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\WorkerConsumerOperation\\Program.cs",
+              "RelativeToolTip": "WorkerConsumerOperation\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:17:39.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\WorkerConsumerOperation\\appsettings.json",
+              "RelativeDocumentMoniker": "WorkerConsumerOperation\\appsettings.json",
+              "ToolTip": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\WorkerConsumerOperation\\appsettings.json",
+              "RelativeToolTip": "WorkerConsumerOperation\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T03:36:43.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "KafkaSettings.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Infrastructure\\Kafka\\KafkaSettings.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Kafka\\KafkaSettings.cs",
+              "ToolTip": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Infrastructure\\Kafka\\KafkaSettings.cs",
+              "RelativeToolTip": "Infrastructure\\Kafka\\KafkaSettings.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:08:17.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsoleLogMessageHandler.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Business\\Handlers\\ConsoleLogMessageHandler.cs",
+              "RelativeDocumentMoniker": "Business\\Handlers\\ConsoleLogMessageHandler.cs",
+              "ToolTip": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Business\\Handlers\\ConsoleLogMessageHandler.cs",
+              "RelativeToolTip": "Business\\Handlers\\ConsoleLogMessageHandler.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:05:59.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IMessageHandler.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Business\\Interfaces\\IMessageHandler.cs",
+              "RelativeDocumentMoniker": "Business\\Interfaces\\IMessageHandler.cs",
+              "ToolTip": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Business\\Interfaces\\IMessageHandler.cs",
+              "RelativeToolTip": "Business\\Interfaces\\IMessageHandler.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:04:26.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\WorkerConsumerOperation\\Worker.cs",
+              "RelativeDocumentMoniker": "WorkerConsumerOperation\\Worker.cs",
+              "ToolTip": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\WorkerConsumerOperation\\Worker.cs",
+              "RelativeToolTip": "WorkerConsumerOperation\\Worker.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAA9wB4AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T10:02:22.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IKafkaConsumerService.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Business\\Interfaces\\IKafkaConsumerService.cs",
+              "RelativeDocumentMoniker": "Business\\Interfaces\\IKafkaConsumerService.cs",
+              "ToolTip": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Business\\Interfaces\\IKafkaConsumerService.cs",
+              "RelativeToolTip": "Business\\Interfaces\\IKafkaConsumerService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:03:20.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WorkerConsumerOperation.csproj",
+              "DocumentMoniker": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\WorkerConsumerOperation\\WorkerConsumerOperation.csproj",
+              "RelativeDocumentMoniker": "WorkerConsumerOperation\\WorkerConsumerOperation.csproj",
+              "ToolTip": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\WorkerConsumerOperation\\WorkerConsumerOperation.csproj",
+              "RelativeToolTip": "WorkerConsumerOperation\\WorkerConsumerOperation.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-27T03:26:25.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\carlo\\source\\repos\\WorkerConsumerOperation\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-27T03:30:56.383Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
